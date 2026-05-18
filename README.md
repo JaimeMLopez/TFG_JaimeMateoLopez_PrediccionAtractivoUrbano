@@ -1,4 +1,4 @@
-Modelos de regresión y aprendizaje automático para la predicción de las ciudades atractivas para el talento
+# Modelos de regresión y aprendizaje automático para la predicción de las ciudades atractivas para el talento
 Bienvenido/a al repositorio oficial de mi Trabajo de Fin de Grado (TFG). Este proyecto aplica técnicas avanzadas de Ciencia de Datos e Inteligencia Artificial para auditar, predecir y simular la competitividad de las principales metrópolis del mundo.
 
 El objetivo principal de este trabajo es abrir la "caja negra" del desarrollo urbano, transformando indicadores macroeconómicos y sociales abstractos en predicciones matemáticas fiables para entender qué factores convierten a una ciudad en un imán para el talento y el capital.
