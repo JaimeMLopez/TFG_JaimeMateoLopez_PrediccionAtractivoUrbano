@@ -51,13 +51,5 @@ Machine Learning: scikit-learn, xgboost
 
 Interpretabilidad (XAI): shap
 
-Estructura del Repositorio
-
-/notebook: Cuaderno interactivo (Jupyter) con el Análisis Exploratorio (EDA), entrenamiento de modelos y análisis SHAP.
-
-/src: Scripts de Python que contienen el código fuente del Sistema de Soporte a la Decisión (DSS) y los módulos de simulación.
-
-/results: Gráficas generadas por el simulador (proyecciones y pruebas de estrés de las ciudades de ejemplo).
-
 ✒️ Autoría y Reconocimientos
 Este repositorio complementa la memoria escrita de mi Trabajo de Fin de Grado. El código se publica en abierto con fines académicos, de divulgación y para fomentar el uso de la Inteligencia Artificial Ética y Transparente en la planificación de las ciudades del futuro.
